@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>간단한 지뢰찾기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>지뢰찾기</h1>
+    <section class="top-bar">
+      <div class="status">
+        <span>남은 지뢰(추정): </span>
+        <strong id="mine-count">10</strong>
+      </div>
+      <button id="reset-btn" type="button">새 게임</button>
+    </section>
+    <p class="hint">좌클릭: 열기 / 우클릭: 깃발</p>
+    <section id="board" class="board" aria-label="지뢰찾기 보드"></section>
+    <p id="message" class="message"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
