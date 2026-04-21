@@ -151,7 +151,7 @@ function checkWin() {
   const safeCells = ROWS * COLS - MINES;
   if (revealedCount === safeCells) {
     gameOver = true;
-    messageEl.textContent = "성공! 모든 지뢰를 피했어요.";
+    messageEl.textContent = "성공! 모든 우성이를 피했어요.";
   }
 }
 
@@ -165,7 +165,7 @@ function onLeftClick(row, col) {
     updateCellUI(row, col);
     revealAllMines();
     gameOver = true;
-    messageEl.textContent = "실패! 지뢰를 밟았어요.";
+    messageEl.textContent = "실패! 우성이를 밟았어요.";
     return;
   }
 
